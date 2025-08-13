@@ -9,6 +9,9 @@
   },
   "dependencies": {
     "core-js": "^3.8.3",
+    "gasp": "^0.0.2",
+    "sass": "^1.90.0",
+    "sass-loader": "^16.0.5",
     "vue": "^3.2.13"
   },
   "devDependencies": {
